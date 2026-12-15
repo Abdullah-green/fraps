@@ -75,3 +75,4 @@ Yes, starting with 15.7.0 the overlay and recorder attach to Vulkan swap chains,
 Fraps is developed by Beepa. Windows, DirectX, and OpenGL are trademarks of Microsoft and the Khronos Group respectively. Release dates and version numbers reflect published builds and may differ from regional store listings.
 
 <!-- m:e2aa919d64 -->
+
